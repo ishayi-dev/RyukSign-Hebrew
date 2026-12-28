@@ -40,6 +40,12 @@
             "value" : "%@ restantes"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נותר %@"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -129,6 +135,12 @@
             "value" : "Mises à jour des apps"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "עדכוני אפליקציות"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -209,6 +221,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Apps de votre bibliothèque avec une nouvelle version."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אפליקציות בספרייה שלך שיש להן גרסה חדשה."
           }
         },
         "id" : {
@@ -306,6 +324,12 @@
             "value" : "VPN intégré"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "VPN מובנה"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -395,6 +419,12 @@
             "value" : "Certificat"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תעודה"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -475,6 +505,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Certificat, mises à jour et VPN au même endroit."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "תעודה, עדכוני אפליקציות ו־VPN במקום אחד."
           }
         },
         "id" : {
@@ -572,6 +608,12 @@
             "value" : "Jours restants"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ימים נותרים"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -659,6 +701,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Terminé"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סיום"
           }
         },
         "id" : {
@@ -750,6 +798,12 @@
             "value" : "Téléchargement"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מוריד"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -837,6 +891,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Téléchargements"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הורדות"
           }
         },
         "id" : {
@@ -928,6 +988,12 @@
             "value" : "Expiré"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פג תוקף"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1015,6 +1081,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Échec"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "נכשל"
           }
         },
         "id" : {
@@ -1106,6 +1178,12 @@
             "value" : "Durée de validité de votre certificat."
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כמה זמן התעודה שלך תקפה."
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1193,6 +1271,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Importation"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מייבא"
           }
         },
         "id" : {
@@ -1284,6 +1368,12 @@
             "value" : "Aucun certificat"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין תעודה"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1373,6 +1463,12 @@
             "value" : "Aucun téléchargement"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "אין הורדות"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1453,6 +1549,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Désactivé"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "כבוי"
           }
         },
         "id" : {
@@ -1541,6 +1643,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Activé"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פועל"
           }
         },
         "id" : {
@@ -1638,6 +1746,12 @@
             "value" : "Ouvrez RyukSign pour actualiser ce widget."
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "פתח את RyukSign כדי לעדכן ווידג'ט זה."
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1718,6 +1832,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Aperçu"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "סקירה כללית"
           }
         },
         "id" : {
@@ -1815,6 +1935,12 @@
             "value" : "Suspendre les téléchargements"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "השהה הורדות"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1902,6 +2028,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "En pause"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מושהה"
           }
         },
         "id" : {
@@ -1993,6 +2125,12 @@
             "value" : "En file d’attente"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בתור"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2080,6 +2218,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Reprendre les téléchargements"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "המשך הורדות"
           }
         },
         "id" : {
@@ -2171,6 +2315,12 @@
             "value" : "Révoqué"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בוטלה"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2251,6 +2401,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Configurer"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הגדרה"
           }
         },
         "id" : {
@@ -2348,6 +2504,12 @@
             "value" : "Signature"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "חותם"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2428,6 +2590,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Activez ou désactivez le VPN de RyukSign."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "הפעל וכבה את ה־VPN של RyukSign."
           }
         },
         "id" : {
@@ -2525,6 +2693,12 @@
             "value" : "À jour"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מעודכן"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2612,6 +2786,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ce qui se télécharge et ce qui vient de finir."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מה מוריד ומה הסתיים אחרון."
           }
         },
         "id" : {
@@ -2703,6 +2883,12 @@
             "value" : "À vérifier"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "דרושה בדיקה"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2792,6 +2978,12 @@
             "value" : "Vérifier"
           }
         },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "בדיקה"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
@@ -2879,6 +3071,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Installation en cours"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "מתקין"
           }
         },
         "id" : {
