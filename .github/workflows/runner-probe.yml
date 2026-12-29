@@ -1,0 +1,15 @@
+name: Runner probe (temporary)
+on: workflow_dispatch
+jobs:
+  ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello-from-ubuntu
+  mac-intel:
+    runs-on: macos-26-intel
+    steps:
+      - run: echo hello-from-mac-intel; sw_vers; xcodebuild -version || true
+  xcode27:
+    runs-on: xcode-27
+    steps:
+      - run: echo hello-from-xcode27; sw_vers; xcodebuild -version || true
